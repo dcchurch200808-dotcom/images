@@ -1,0 +1,173 @@
+{
+  "Version": "v1-ef90f84146",
+  "Files": {
+    "backgrounds/ambient.png": {
+      "Size": 5653,
+      "SHA256": "d00924ee3dc1579ded8b6820a21a8b7b0185760605ed02ef2d829a8cb04ac8cc",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "backgrounds/login-bottom.png": {
+      "Size": 6369,
+      "SHA256": "265aa76edb579f7506ac746426af29b8aa42f715381760f2c699677e6e53671a",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "backgrounds/login-top.png": {
+      "Size": 5028,
+      "SHA256": "c623cd5204df51971a29e0b62ab433372ec41bfcfaed5d3baa38c79a8df6ac8c",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "backgrounds/menu.png": {
+      "Size": 686506,
+      "SHA256": "0a1cdeb5959da432a9080073c6d3b581c777d84b948938de5a1a3c8b907ac2fe",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "backgrounds/sidebar.png": {
+      "Size": 1876,
+      "SHA256": "c05fceb89df838dc56e7a9fd4e153ec2ae39100d2e9b1d51ad7fcf38fad4a03f",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "branding/logo.png": {
+      "Size": 3371,
+      "SHA256": "ba1759ea1c85246bfe24ab785e4f52bba1661f5a15b15aabe979bcf9e8e47b7b",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "branding/wordmark.png": {
+      "Size": 6230,
+      "SHA256": "f713b9184ef36e807df4c7ae93203acdea7908493f1cd8b9689ff778601ad1a5",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "fonts/inter-bold.ttf": {
+      "Size": 330508,
+      "SHA256": "71fbde0e77f05a55da81b259561790e085e4d7628f8c608698061b448d3c88d5",
+      "Kind": "font",
+      "Runtime": true
+    },
+    "fonts/inter-medium.ttf": {
+      "Size": 417300,
+      "SHA256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+      "Kind": "font",
+      "Runtime": true
+    },
+    "fonts/inter-regular.ttf": {
+      "Size": 325388,
+      "SHA256": "884ef6fd1631cfd7511f4cdd5eb024130c544b4c2bd1b38adb33287a2103b8d7",
+      "Kind": "font",
+      "Runtime": true
+    },
+    "fonts/inter-regular.woff2": {
+      "Size": 111268,
+      "SHA256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+      "Kind": "data",
+      "Runtime": false
+    },
+    "fonts/inter-semibold.ttf": {
+      "Size": 419744,
+      "SHA256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+      "Kind": "font",
+      "Runtime": true
+    },
+    "icons/discord.png": {
+      "Size": 739,
+      "SHA256": "111235863b8889faf55ea7790e79ca302d4a5ae13d55ef5973758dd03e82cca6",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "icons/ui.png": {
+      "Size": 5201,
+      "SHA256": "7c9e6c226147660017133ba9e3de5410124fab108ddaaf76c9d13d9ac63cd6d0",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "licenses/clash-grotesk.txt": {
+      "Size": 12734,
+      "SHA256": "145e7fe2429a3336ba215c070ef722000e01348a3e1baaa127e871bb5012f554",
+      "Kind": "data",
+      "Runtime": true
+    },
+    "licenses/inter.txt": {
+      "Size": 4380,
+      "SHA256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "Kind": "data",
+      "Runtime": true
+    },
+    "logos/butterfly-1.png": {
+      "Size": 58312,
+      "SHA256": "f520b01b11b28ea21f5d7904e8afee3fae0407f1d9257eb6bc10d4cbcf6b1da8",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/butterfly-2.png": {
+      "Size": 54104,
+      "SHA256": "703ce340c56d9819501d29dc38310948d645edaacf6d4802aa87b09ae0d389fb",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/butterfly-3.png": {
+      "Size": 33127,
+      "SHA256": "fbe1b537bfbdd1dcb676cd86062d3054e4832c0add2098e6c950220adb762dbf",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/classic.png": {
+      "Size": 7907,
+      "SHA256": "c19c869ebcf2b4133d71bd942b3b92d7146847ac7acaf29dd532caf8d2fc039c",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/compass.png": {
+      "Size": 8241,
+      "SHA256": "8847d34ac9436250c795dfe0164ccdb1315f6c4096cd1f9d34f9832be24fd1e9",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/framed.png": {
+      "Size": 140315,
+      "SHA256": "aae2c8ea481c50057180839d3cd3bf52bba143ba080510489f8833d80285a4ac",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/orbit.png": {
+      "Size": 6359,
+      "SHA256": "cacdf5fd8401d832356f87de1179d2ccdd5145d2215b7f78f78d2ad11a096f2f",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/ribbon.png": {
+      "Size": 6144,
+      "SHA256": "a03221910352033db9fbbe339afbddaf6a7c7813ad9dde1d909d6107fc347217",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "logos/star.png": {
+      "Size": 246760,
+      "SHA256": "cfafe1cfd03a5fac293d8b1c0d2cb0eb4f128afb4941ebd2467a8b7578f3417d",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "ui/ripple.png": {
+      "Size": 6067,
+      "SHA256": "6c53522fa3600ac989e7598a9490863daa1eaabe1cb2040341a83fb3b84565bc",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "ui/slider-thumb.png": {
+      "Size": 3773,
+      "SHA256": "7715ac95aacc64484f168750df14444d8cda81df837d8fcad0face8b2a53977c",
+      "Kind": "png",
+      "Runtime": true
+    },
+    "ui/slider-track.png": {
+      "Size": 796,
+      "SHA256": "8ed1ae743d75f1db7ae0a507e712bd5699edcf83f8790d4f852710b9e84b2e3c",
+      "Kind": "png",
+      "Runtime": true
+    }
+  }
+}
